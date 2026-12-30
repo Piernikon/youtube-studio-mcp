@@ -1,0 +1,25 @@
+# Security & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+rclone.conf
+credentials*.json
+client_secret*.json
+.chrome-profile/
+.claude/settings.local.json
+
+# Python / Node / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+.DS_Store
